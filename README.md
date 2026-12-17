@@ -95,3 +95,9 @@ No. | Image | Pixels | Direct link
 47 | [Survivor](archive/Survivor.png) | 1254 × 1254 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/archive/Survivor.png)
 48 | [Valley](archive/Valley.png) | 1672 × 941 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/archive/Valley.png)
 49 | [muddlands-mascot](archive/muddlands-mascot.png) | 1254 × 1254 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/archive/muddlands-mascot.png)
+
+### Misc
+
+No. | Image | Pixels | Direct link
+---|---|---|---
+50 | [Rust Admin](misc/rust-admin.png) | 1254 × 1254 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/misc/rust-admin.png)
