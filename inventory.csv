@@ -50,3 +50,8 @@ number,path,width,height,raw_url
 49,archive/muddlands-mascot.png,1254,1254,https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/archive/muddlands-mascot.png
 50,misc/rust-admin.png,1254,1254,https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/misc/rust-admin.png
 51,misc/MuddsRadio-artwork.png,2172,724,https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/misc/MuddsRadio-artwork.png
+52,purge/header.png,1024,512,https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/purge/header.png
+53,purge/announcement.png,1200,675,https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/purge/announcement.png
+54,purge/24-hours.png,1200,675,https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/purge/24-hours.png
+55,purge/1-hour.png,1200,675,https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/purge/1-hour.png
+56,purge/live.png,1200,675,https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/purge/live.png

@@ -102,3 +102,17 @@ No. | Image | Pixels | Direct link
 ---|---|---|---
 50 | [Rust Admin](misc/rust-admin.png) | 1254 × 1254 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/misc/rust-admin.png)
 51 | [Mudds Radio banner](misc/MuddsRadio-artwork.png) | 2172 × 724 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/misc/MuddsRadio-artwork.png)
+
+### Purge Night
+
+![Purge Night](purge/header.png)
+
+PvP and raiding start at 7 PM Central on the Wednesday before the monthly wipe. All players and bases are vulnerable, including offline players. Restore the regular header after wipe.
+
+No. | Image | Pixels | Direct link
+---|---|---|---
+52 | [header](purge/header.png) | 1024 × 512 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/purge/header.png)
+53 | [announcement](purge/announcement.png) | 1200 × 675 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/purge/announcement.png)
+54 | [24-hours](purge/24-hours.png) | 1200 × 675 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/purge/24-hours.png)
+55 | [1-hour](purge/1-hour.png) | 1200 × 675 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/purge/1-hour.png)
+56 | [live](purge/live.png) | 1200 × 675 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/purge/live.png)
