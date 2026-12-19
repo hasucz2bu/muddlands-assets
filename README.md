@@ -1,33 +1,27 @@
 # MUDDLANDS
 
-![MUDDLANDS — Survive Together. Build Your Legacy.](branding/muddlands-banner.png)
+![MUDDLANDS - Survive Together. Build Your Legacy.](branding/muddlands-banner.png)
 
-[Asset inventory](inventory.csv) · [Naming and filing guide](CONTRIBUTING.md) · [Original contact sheet](archive/Preview.jpg)
+[Browse all packs](environments/) · [Inventory](inventory.csv) · [Build and naming guide](CONTRIBUTING.md)
 
 ## Rust
 
-Choose an environment for its header and shared artwork. Use **Raw header** for the direct image URL.
+Each pack contains **51 PNGs** in eight folders. Open a pack for all direct URLs, or use the quick links below.
 
-Environment | Browser label | 1024 × 512 PNG
----|---|---
-[Production](environments/production/) | Gold · no label | [Raw header](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/rust/header.png)
-[Staging](environments/staging/) | Orange · STAGING SERVER | [Raw header](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/rust/header-staging.png)
-[Ferrite](environments/ferrite/) | Cyan · FERRITE SERVER | [Raw header](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/rust/header-ferrite.png)
-[Aux](environments/aux01/) | Purple · AUX SERVER | [Raw header](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/rust/header-aux.png)
-[Dev](environments/dev/) | Green · DEV SERVER | [Raw header](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/rust/header-dev.png)
+Pack | Identifier | Browser header | Logo | Loading screen
+---|---|---|---|---
+[Production](environments/production/) | Gold, unlabeled | [Raw PNG](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/environments/production/rust/header.png) | [Shield](environments/production/branding/logo.png) | [Loading](environments/production/rust/loading.png)
+[Staging](environments/staging/) | Orange | [Raw PNG](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/environments/staging/rust/header.png) | [Shield](environments/staging/branding/logo.png) | [Loading](environments/staging/rust/loading.png)
+[Ferrite](environments/ferrite/) | Cyan | [Raw PNG](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/environments/ferrite/rust/header.png) | [Shield](environments/ferrite/branding/logo.png) | [Loading](environments/ferrite/rust/loading.png)
+[Aux](environments/aux01/) | Purple | [Raw PNG](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/environments/aux01/rust/header.png) | [Shield](environments/aux01/branding/logo.png) | [Loading](environments/aux01/rust/loading.png)
+[Dev](environments/dev/) | Green | [Raw PNG](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/environments/dev/rust/header.png) | [Shield](environments/dev/branding/logo.png) | [Loading](environments/dev/rust/loading.png)
 
-Each launcher sets its own header. Keep the setting out of `server.cfg` to avoid overrides. After a Purge wipe, restore the [normal Production header](rust/header.png). The [legacy header](header.png) remains available for existing links.
+The existing launchers still use the original [browser header URLs](rust/). These match the pack headers byte for byte. After a Purge wipe, restore the [normal Production header](rust/header.png).
 
-## Library
+## Source library
 
-Collection | Contents
----|---
-[Branding](branding/) | [Shield](branding/muddlands-logo.png), [round icon](branding/muddlands-icon.png), mascot, wordmark and banner
-[Environments](environments/) | Five server headers and links to [shared Rust graphics](rust/)
-[Plugins](plugins/) | Nine panel banners for in-game features
-[Community](community/) | [Discord](discord/), [announcements](announcements/) and [radio](radio/)
-[Events](events/) | [Purge Night](purge/) header, countdown and announcements
-[Archive](archive/) | Previous concepts, legacy header and original contact sheet
-[Misc](misc/) | Alternate admin and radio artwork
+The top-level folders keep existing server and plugin links working. Start in [environments](environments/) for finished files.
 
-The [inventory](inventory.csv) lists all 61 published image paths. Collection pages link to the same files so existing server and plugin URLs stay valid.
+[Branding](branding/) · [Rust](rust/) · [Plugins](plugins/) · [Community](community/) · [Events](events/) · [Misc](misc/) · [Archive](archive/)
+
+The [inventory](inventory.csv) tracks 255 pack files, 55 source paths and 6 archive entries. Filter by `kind=pack` and your environment to get a single set.

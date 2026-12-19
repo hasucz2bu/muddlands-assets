@@ -1,15 +1,20 @@
-[MUDDLANDS](../README.md) / Environments
+[MUDDLANDS](../README.md) / Packs
 
-# Server environments
+# Server artwork
 
-Environment | Browser label | 1024 × 512 PNG
----|---|---
-[Production](../environments/production/) | Gold · no label | [Raw header](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/rust/header.png)
-[Staging](../environments/staging/) | Orange · STAGING SERVER | [Raw header](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/rust/header-staging.png)
-[Ferrite](../environments/ferrite/) | Cyan · FERRITE SERVER | [Raw header](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/rust/header-ferrite.png)
-[Aux](../environments/aux01/) | Purple · AUX SERVER | [Raw header](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/rust/header-aux.png)
-[Dev](../environments/dev/) | Green · DEV SERVER | [Raw header](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/rust/header-dev.png)
+Each folder is a complete, portable pack. The same relative path works in every environment. For example, [Staging rules](staging/rust/rules.png) and [Dev rules](dev/rust/rules.png) both use `rust/rules.png`.
 
-Each environment has a distinct browser header. The other [Rust graphics](../rust/), [brand assets](../branding/) and [plugin panels](../plugins/) are shared. The folder name `aux01` avoids the reserved Windows name `AUX`.
+[Production](production/) · [Staging](staging/) · [Ferrite](ferrite/) · [Aux](aux01/) · [Dev](dev/)
 
-Use the [filing guide](../CONTRIBUTING.md) for new variants.
+Folder | Files | Contents
+---|---:|---
+branding | 7 | Shield, alternate, mascot, icon, banner, radio mark and wordmark
+rust | 7 | Header, admin graphic, HUD, loading, menu, rules and welcome
+plugins | 9 | In-game panels
+discord | 8 | Icon, banner, invite and channel graphics
+announcements | 9 | Events, maintenance, availability and wipe notices
+radio | 4 | Cover, icon, banner and on-air card
+purge | 5 | Header, countdown, announcement and live notice
+misc | 2 | Admin and radio alternates
+
+Production preserves the original art. Other packs use the approved server plates and compact names for small graphics. Use the text to identify a server even if colors are hard to distinguish.

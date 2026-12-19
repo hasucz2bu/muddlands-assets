@@ -1,0 +1,6 @@
+*.png binary
+*.jpg binary
+*.md text eol=lf
+*.csv text eol=lf
+*.cs text eol=lf
+*.mjs text eol=lf

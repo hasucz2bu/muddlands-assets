@@ -1,34 +1,36 @@
-# Adding MUDDLANDS artwork
+# Maintaining MUDDLANDS artwork
 
-[Library](README.md) · [Inventory](inventory.csv) · [Environments](environments/)
+[Library](README.md) · [Packs](environments/) · [Inventory](inventory.csv)
 
-## Choose a location
+## File layout
 
-- Keep published filenames and capitalization stable. The [Rust headers](rust/) and [Purge set](purge/) already have public URLs. Update a file in place only when every existing link should get the replacement.
-- Use [branding](branding/) for master designs, [rust](rust/) for shared in-game screens and [plugins](plugins/) for shared plugin panels.
-- File shared community artwork under [discord](discord/), [announcements](announcements/) or [radio](radio/). Link new collections from [community](community/).
-- Keep Purge artwork in [purge](purge/). Give a new event its own folder under [events](events/).
-- Put **new environment-specific artwork** under `environments/<environment>/<collection>/<asset-key>.png`. For example, a new Staging loading screen would be `environments/staging/rust/loading.png`. Link shared files from each environment page without copying them.
-- Keep retired concepts in [archive](archive/). For a published file that still serves old links, keep its path and mark it as legacy in the index.
+Use `environments/<environment>/<collection>/<asset-key>.png` for generated files. Environment folders are `production`, `staging`, `ferrite`, `aux01` and `dev`. Use **Aux** in artwork. Windows reserves the name AUX.
 
-## Name files consistently
+Keep the existing source URLs and capitalization stable. Use lowercase letters, digits and hyphens for new names. Keep IDs stable. Edit master images in their original locations and regenerate packs. Hand edits inside packs will be overwritten. The six historical entries stay outside the packs.
 
-Use lowercase English letters, digits and hyphens. Choose a short descriptive name such as `hud-logo.png` or `server-offline.png`. Skip spaces, dates and version suffixes. Use PNG for new game graphics. Keep original formats for archived material.
+## Check a checkout
 
-Environment folders are `production`, `staging`, `ferrite`, `aux01` and `dev`. Windows reserves `aux` even with an extension. Use **Aux** for the visible name. Existing published paths are exceptions to the new naming convention.
+From the repository root, run `node tools/catalog.mjs` with Node.js 22 or newer. No packages or network access are required. This checks paths, PNG dimensions, hashes, header parity, distinct environment variants, generated indexes and local link targets. Review legibility and cropping separately.
 
-## Update the inventory
+## Rebuild after a source change
 
-Keep one row per published image path, including older links. The first five columns retain their original order.
+Use Windows PowerShell from the repository root with the .NET Framework compiler. Start from a clean checkout. The export uses the approved full and compact plate sheets in `tools/labels/`. The sheets are build inputs and are excluded from the publication inventory.
 
-Column | Meaning
----|---
-`number` | Permanent ID. Assign the next unused number and never renumber existing rows.
-`path` | Case-sensitive path from the repository root, with forward slashes.
-`width`, `height` | Actual pixel dimensions.
-`raw_url` | Direct PNG or JPEG URL on the main branch. Copy the prefix from a nearby row and append the exact path.
-`collection` | Artwork category, such as `rust`, `plugins` or `archive`.
-`environment` | Environment folder name or `shared` for artwork outside a specific pack.
-`asset_key` | Stable role within a collection, such as `header`. Reuse the same key across environment variants.
+```powershell
+$exe = Join-Path $env:TEMP ("MuddlandsPacks-" + [guid]::NewGuid() + ".exe")
+& "$env:WINDIR\Microsoft.NET\Framework64\v4.0.30319\csc.exe" /nologo /r:System.Drawing.dll "/out:$exe" tools\Packs.cs
+if ($LASTEXITCODE) { throw "Compile failed" }
+& $exe
+if ($LASTEXITCODE) { throw "Export failed" }
+node tools/catalog.mjs --write
+if ($LASTEXITCODE) { throw "Catalog update failed" }
+node tools/catalog.mjs
+```
 
-Before publishing, check the image size, unique ID and path, then update the collection index and any affected environment pages. Check the raw URL after publishing.
+Review every changed layout before publishing. Check the wide banner motto, circular icons, loading screen, countdown and event times. Preserve the approved normal and event header distinction.
+
+## Inventory contract
+
+The first 61 rows are the original records. Keep their order, IDs and exact paths. The first eight fields hold the ID, path, pixel dimensions, raw URL, collection, environment and role. The catalog generates `kind`, `source_id` and `sha256`, then generates the pack rows and five README files. The role is shared across variants. Use the full path for a unique lookup.
+
+This build targets the current 51 roles. Adding another role requires extending the source list, layout rules and checks in both tools while preserving existing IDs. Do not append rows manually to the generated section.
