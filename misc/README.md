@@ -1,4 +1,8 @@
-# Misc images
+[MUDDLANDS](../README.md) / Misc
 
-- [Mudds Radio banner](MuddsRadio-artwork.png) · [Raw PNG](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/misc/MuddsRadio-artwork.png)
-- [Rust Admin mascot](rust-admin.png) · [Raw PNG](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/misc/rust-admin.png)
+# Misc artwork
+
+ID | Artwork | Pixels | Download
+---:|---|---:|---
+50 | [Rust admin mascot](../misc/rust-admin.png) | 1254 × 1254 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/misc/rust-admin.png)
+51 | [Mudds Radio banner](../misc/MuddsRadio-artwork.png) | 2172 × 724 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/misc/MuddsRadio-artwork.png)
