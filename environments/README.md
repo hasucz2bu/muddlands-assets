@@ -9,7 +9,7 @@ Each folder is a complete, portable pack. The same relative path works in every 
 Folder | Files | Contents
 ---|---:|---
 branding | 7 | Shield, alternate, mascot, icon, banner, radio mark and wordmark
-rust | 7 | Header, admin graphic, HUD, loading, menu, rules and welcome
+rust | 8 | Header, server icon, admin graphic, HUD, loading, menu, rules and welcome
 plugins | 9 | In-game panels
 discord | 8 | Icon, banner, invite and channel graphics
 announcements | 9 | Events, maintenance, availability and wipe notices

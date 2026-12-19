@@ -1,5 +1,6 @@
 // Run from the repository root with Node.js 22+ (no dependencies).
 import {readFileSync, writeFileSync, readdirSync} from 'node:fs';
+import {execFileSync} from 'node:child_process';
 import {createHash} from 'node:crypto';
 import {posix as path} from 'node:path';
 import assert from 'node:assert/strict';
@@ -60,6 +61,26 @@ for (const env of packs) {
         count++;
     }
     assert.equal(count,51,env);
+}
+// Append derived icons after the original 316 entries so existing IDs never shift.
+const icons = new Set();
+for (const env of packs) {
+    const dir = 'environments/'+env+'/';
+    const production = env==='production';
+    const source = dir+'branding/'+(production?'logo':'icon')+'.png';
+    const file = dir+'rust/server-icon.png';
+    const master = rows.find(row=>row[1]===source);
+    assert(master,source);
+    if (process.argv.includes('--write')) {
+        // Leave clearance around the shield and the compact labels for the circular UI.
+        execFileSync('magick',[source,'-colorspace','sRGB','-resize',production?'202x202':'248x248',
+            '-background','none','-gravity','center','-extent','256x256','-strip','PNG32:'+file],
+            {stdio:'inherit'});
+        files.add(file);
+    }
+    const digest = add([rows.length+1,file,256,256,base+file,'rust',env,'server-icon'],'pack',master[0]);
+    assert(!icons.has(digest),'Duplicate server icon: '+env);
+    icons.add(digest);
 }
 for (const file of files) {
     if (/\.(png|jpe?g)$/i.test(file) && !file.startsWith('tools/labels/')) assert(hashes.has(file),file);

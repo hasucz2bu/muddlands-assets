@@ -33,7 +33,7 @@ Review every changed layout before publishing. Check the wide banner motto, circ
 
 The first 61 rows are the original records. Keep their order, IDs and exact paths. The first eight fields hold the ID, path, pixel dimensions, raw URL, collection, environment and role. The catalog generates `kind`, `source_id` and `sha256`, then generates the pack rows, gallery hub, source galleries and five pack galleries. The role is shared across variants. Use the full path for a unique lookup.
 
-This build targets the current 51 roles. Adding another role requires extending the source list, layout rules and checks in both tools while preserving existing IDs. Do not append rows manually to the generated section.
+The exporter builds the original 51 roles. The catalog appends a 256 × 256 server icon to each pack (IDs 317–321) following [Facepunch’s circular icon guidance](https://wiki.facepunch.com/rust/custom-server-icon). The icon’s source ID points to the pack shield or round icon. Use ImageMagick 7 with WebP support for every `--write` run. Adding another role requires extending the source list, layout rules and checks in both tools while preserving existing IDs. Do not append rows manually to the generated section.
 
 ## Visual galleries
 

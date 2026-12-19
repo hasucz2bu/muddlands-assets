@@ -4,7 +4,7 @@
 
 ## Environment packs
 
-Choose a header to browse all 51 images for that server. Each pack includes eight collections.
+Choose a header to browse all 52 images for that server. Each pack includes eight collections.
 
 Production | Staging | Ferrite
 :---: | :---: | :---:

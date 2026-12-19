@@ -2,7 +2,7 @@
 
 # Production Server
 
-51 images · Select a preview to inspect the original or **Raw** for a direct PNG link.
+52 images · Select a preview to inspect the original or **Raw** for a direct PNG link.
 
 [Branding](#branding) · [Rust](#rust) · [Plugins](#plugins) · [Discord](#discord) · [Announcements](#announcements) · [Radio](#radio) · [Purge Night](#purge-night) · [Misc](#misc)
 
@@ -26,13 +26,13 @@ Admin | HUD logo | Loading
 :---: | :---: | :---:
 [![Admin](../../gallery/thumbs/009.webp)](rust/admin.png)<br>№ 69 · 1024 × 1024 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/environments/production/rust/admin.png) | [![HUD logo](../../gallery/thumbs/010.webp)](rust/hud-logo.png)<br>№ 70 · 512 × 512 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/environments/production/rust/hud-logo.png) | [![Loading](../../gallery/thumbs/011.webp)](rust/loading.png)<br>№ 71 · 1920 × 1080 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/environments/production/rust/loading.png)
 
-Menu background | Rules
-:---: | :---:
-[![Menu background](../../gallery/thumbs/012.webp)](rust/menu-background.png)<br>№ 72 · 1920 × 1080 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/environments/production/rust/menu-background.png) | [![Rules](../../gallery/thumbs/013.webp)](rust/rules.png)<br>№ 73 · 1920 × 1080 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/environments/production/rust/rules.png)
+Menu background | Rules | Welcome
+:---: | :---: | :---:
+[![Menu background](../../gallery/thumbs/012.webp)](rust/menu-background.png)<br>№ 72 · 1920 × 1080 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/environments/production/rust/menu-background.png) | [![Rules](../../gallery/thumbs/013.webp)](rust/rules.png)<br>№ 73 · 1920 × 1080 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/environments/production/rust/rules.png) | [![Welcome](../../gallery/thumbs/014.webp)](rust/welcome.png)<br>№ 74 · 1920 × 1080 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/environments/production/rust/welcome.png)
 
-Welcome | Production header
+Production header | Server icon
 :---: | :---:
-[![Welcome](../../gallery/thumbs/014.webp)](rust/welcome.png)<br>№ 74 · 1920 × 1080 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/environments/production/rust/welcome.png) | [![Production header](../../gallery/thumbs/057.webp)](rust/header.png)<br>№ 112 · 1024 × 512 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/environments/production/rust/header.png)
+[![Production header](../../gallery/thumbs/057.webp)](rust/header.png)<br>№ 112 · 1024 × 512 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/environments/production/rust/header.png) | [![Server icon](../../gallery/thumbs/317.webp)](rust/server-icon.png)<br>№ 317 · 256 × 256 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/environments/production/rust/server-icon.png)
 
 ## Plugins
 

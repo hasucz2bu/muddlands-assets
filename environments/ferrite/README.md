@@ -2,7 +2,7 @@
 
 # Ferrite Server
 
-51 images · Select a preview to inspect the original or **Raw** for a direct PNG link.
+52 images · Select a preview to inspect the original or **Raw** for a direct PNG link.
 
 [Branding](#branding) · [Rust](#rust) · [Plugins](#plugins) · [Discord](#discord) · [Announcements](#announcements) · [Radio](#radio) · [Purge Night](#purge-night) · [Misc](#misc)
 
@@ -26,13 +26,13 @@ Admin | HUD logo | Loading
 :---: | :---: | :---:
 [![Admin](../../gallery/thumbs/171.webp)](rust/admin.png)<br>№ 171 · 1024 × 1024 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/environments/ferrite/rust/admin.png) | [![HUD logo](../../gallery/thumbs/172.webp)](rust/hud-logo.png)<br>№ 172 · 512 × 512 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/environments/ferrite/rust/hud-logo.png) | [![Loading](../../gallery/thumbs/173.webp)](rust/loading.png)<br>№ 173 · 1920 × 1080 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/environments/ferrite/rust/loading.png)
 
-Menu background | Rules
-:---: | :---:
-[![Menu background](../../gallery/thumbs/174.webp)](rust/menu-background.png)<br>№ 174 · 1920 × 1080 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/environments/ferrite/rust/menu-background.png) | [![Rules](../../gallery/thumbs/175.webp)](rust/rules.png)<br>№ 175 · 1920 × 1080 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/environments/ferrite/rust/rules.png)
+Menu background | Rules | Welcome
+:---: | :---: | :---:
+[![Menu background](../../gallery/thumbs/174.webp)](rust/menu-background.png)<br>№ 174 · 1920 × 1080 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/environments/ferrite/rust/menu-background.png) | [![Rules](../../gallery/thumbs/175.webp)](rust/rules.png)<br>№ 175 · 1920 × 1080 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/environments/ferrite/rust/rules.png) | [![Welcome](../../gallery/thumbs/176.webp)](rust/welcome.png)<br>№ 176 · 1920 × 1080 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/environments/ferrite/rust/welcome.png)
 
-Welcome | Ferrite header
+Ferrite header | Server icon
 :---: | :---:
-[![Welcome](../../gallery/thumbs/176.webp)](rust/welcome.png)<br>№ 176 · 1920 × 1080 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/environments/ferrite/rust/welcome.png) | [![Ferrite header](../../gallery/thumbs/059.webp)](rust/header.png)<br>№ 214 · 1024 × 512 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/environments/ferrite/rust/header.png)
+[![Ferrite header](../../gallery/thumbs/059.webp)](rust/header.png)<br>№ 214 · 1024 × 512 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/environments/ferrite/rust/header.png) | [![Server icon](../../gallery/thumbs/319.webp)](rust/server-icon.png)<br>№ 319 · 256 × 256 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/environments/ferrite/rust/server-icon.png)
 
 ## Plugins
 

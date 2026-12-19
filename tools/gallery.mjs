@@ -55,7 +55,7 @@ export function galleries(rows,outputs,packs,names,collections,write) {
         headers.push({...header,dir,name:names[i]});
         const lines=['[Gallery](../../gallery/) / [All packs](../README.md) / [Inventory](../../inventory.csv)','',
             '# '+names[i]+' Server','',
-            '51 images · Select a preview to inspect the original or **Raw** for a direct PNG link.','',
+            items.length+' images · Select a preview to inspect the original or **Raw** for a direct PNG link.','',
             collections.map(cat=>'['+groupName(cat)+'](#'+groupName(cat).toLowerCase().replaceAll(' ','-')+')').join(' · '),''];
         for(const cat of collections) {
             const section=items.filter(x=>x.cat===cat);
@@ -66,7 +66,7 @@ export function galleries(rows,outputs,packs,names,collections,write) {
     const hub=['[MUDDLANDS](../README.md) / [Inventory](../inventory.csv)','',
         '# Artwork gallery','',
         '## Environment packs','',
-        'Choose a header to browse all 51 images for that server. Each pack includes eight collections.','',
+        'Choose a header to browse all 52 images for that server. Each pack includes eight collections.','',
         ...grid(headers,x=>'[!['+x.name+' pack]('+path.relative('gallery',x.thumb)+')](../'+x.dir+'/)<br>[Open '+x.name+'](../'+x.dir+'/) · [Raw header]('+x.url+')'),
         '## Source collections','',
         'Select a collection to see the master artwork, dimensions and direct file links.',''];
