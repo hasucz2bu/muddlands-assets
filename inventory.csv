@@ -56,3 +56,7 @@ number,path,width,height,raw_url
 55,purge/1-hour.png,1200,675,https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/purge/1-hour.png
 56,purge/live.png,1200,675,https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/purge/live.png
 57,rust/header.png,1024,512,https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/rust/header.png
+58,rust/header-staging.png,1024,512,https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/rust/header-staging.png
+59,rust/header-ferrite.png,1024,512,https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/rust/header-ferrite.png
+60,rust/header-aux.png,1024,512,https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/rust/header-aux.png
+61,rust/header-dev.png,1024,512,https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/rust/header-dev.png

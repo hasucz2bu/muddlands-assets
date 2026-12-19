@@ -12,7 +12,9 @@ Survive together. Build your legacy.
 
 Use the [1024 × 512 header](rust/header.png) for normal play and restore it after a Purge wipe. The [wide banner](branding/muddlands-banner.png) remains the promotional artwork. The original [header](header.png) stays available for older links.
 
-Production sets this URL at launch. Avoid duplicating the setting in `server.cfg`.
+Each launcher sets its own header. Use the [labeled Rust headers](#rust) for Staging, Ferrite, Aux and Dev. Keep Production unlabeled and avoid duplicating the launch setting in `server.cfg`.
+
+Normal Production setting
 
 ```cfg
 server.headerimage "https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/rust/header.png"
@@ -38,6 +40,10 @@ No. | Image | Pixels | Direct link
 No. | Image | Pixels | Direct link
 ---|---|---|---
 57 | [Production header](rust/header.png) | 1024 × 512 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/rust/header.png)
+58 | [Staging Server (orange)](rust/header-staging.png) | 1024 × 512 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/rust/header-staging.png)
+59 | [Ferrite Server (cyan)](rust/header-ferrite.png) | 1024 × 512 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/rust/header-ferrite.png)
+60 | [Aux Server (purple)](rust/header-aux.png) | 1024 × 512 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/rust/header-aux.png)
+61 | [Dev Server (green)](rust/header-dev.png) | 1024 × 512 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/rust/header-dev.png)
 08 | [Legacy header](header.png) | 1024 × 512 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/header.png)
 09 | [admin](rust/admin.png) | 1024 × 1024 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/rust/admin.png)
 10 | [hud-logo](rust/hud-logo.png) | 512 × 512 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/rust/hud-logo.png)
