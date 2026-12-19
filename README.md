@@ -4,14 +4,18 @@
 
 Survive together. Build your legacy.
 
-[Full gallery](archive/Preview.jpg) · [Image inventory](inventory.csv)
+[Original gallery](archive/Preview.jpg) · [Image inventory](inventory.csv)
 
 ## Rust server browser
 
-Use this line in server.cfg. Keep header.png at the repository root when updating the artwork.
+![MUDDLANDS Rust server browser header](rust/header.png)
+
+Use the [1024 × 512 header](rust/header.png) for normal play and restore it after a Purge wipe. The [wide banner](branding/muddlands-banner.png) remains the promotional artwork. The original [header](header.png) stays available for older links.
+
+Production sets this URL at launch. Avoid duplicating the setting in `server.cfg`.
 
 ```cfg
-server.headerimage "https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/header.png"
+server.headerimage "https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/rust/header.png"
 ```
 
 ## Image library
@@ -33,7 +37,8 @@ No. | Image | Pixels | Direct link
 ### Rust
 No. | Image | Pixels | Direct link
 ---|---|---|---
-08 | [header](header.png) | 1024 × 512 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/header.png)
+57 | [Production header](rust/header.png) | 1024 × 512 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/rust/header.png)
+08 | [Legacy header](header.png) | 1024 × 512 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/header.png)
 09 | [admin](rust/admin.png) | 1024 × 1024 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/rust/admin.png)
 10 | [hud-logo](rust/hud-logo.png) | 512 × 512 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/rust/hud-logo.png)
 11 | [loading](rust/loading.png) | 1920 × 1080 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/rust/loading.png)
