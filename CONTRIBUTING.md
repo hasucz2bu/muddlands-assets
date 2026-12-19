@@ -14,7 +14,7 @@ From the repository root, run `node tools/catalog.mjs` with Node.js 22 or newer.
 
 ## Rebuild after a source change
 
-Use Windows PowerShell from the repository root with the .NET Framework compiler. Start from a clean checkout. The export uses the approved full and compact plate sheets in `tools/labels/`. The sheets are build inputs and are excluded from the publication inventory.
+Use Windows PowerShell from the repository root with the .NET Framework compiler. Start from a clean checkout. Install ImageMagick 7 with WebP support for new or changed previews. The export uses the approved full and compact plate sheets in `tools/labels/`. The sheets are build inputs and are excluded from the publication inventory.
 
 ```powershell
 $exe = Join-Path $env:TEMP ("MuddlandsPacks-" + [guid]::NewGuid() + ".exe")
@@ -31,6 +31,18 @@ Review every changed layout before publishing. Check the wide banner motto, circ
 
 ## Inventory contract
 
-The first 61 rows are the original records. Keep their order, IDs and exact paths. The first eight fields hold the ID, path, pixel dimensions, raw URL, collection, environment and role. The catalog generates `kind`, `source_id` and `sha256`, then generates the pack rows and five README files. The role is shared across variants. Use the full path for a unique lookup.
+The first 61 rows are the original records. Keep their order, IDs and exact paths. The first eight fields hold the ID, path, pixel dimensions, raw URL, collection, environment and role. The catalog generates `kind`, `source_id` and `sha256`, then generates the pack rows, gallery hub, source galleries and five pack galleries. The role is shared across variants. Use the full path for a unique lookup.
 
 This build targets the current 51 roles. Adding another role requires extending the source list, layout rules and checks in both tools while preserving existing IDs. Do not append rows manually to the generated section.
+
+## Visual galleries
+
+Run `node tools/catalog.mjs --write` from the repository root after rebuilding artwork. This refreshes the gallery pages and missing or changed previews. Use `node tools/catalog.mjs` for read-only verification. The check runs offline without ImageMagick.
+
+[The gallery](gallery/) links to the five packs and nine source collections. Each 480 × 270 WebP fits the original aspect ratio against a navy background. Only the preview is flattened. The original files retain transparency. Use the original **Raw** links in server and plugin settings.
+
+The [preview index](gallery/preview-index.csv) pairs each original SHA-256 with the thumbnail path and checksum. Identical images reuse the first matching preview. Keep thumbnails outside the artwork inventory. Edit the gallery generator in `tools/gallery.mjs` to change page layouts. If a source changes to match an existing file, review any orphan reported by the generator before removing it.
+
+## Offline browsing
+
+Run `node tools/offline.mjs` from the repository root. It checks the catalog and writes `MUDDLANDS-Gallery.html` in the parent directory. Open that file in a browser. Previews, filters and search work offline. Original files open from GitHub. Choose **All packs** to compare variants or **Sources** to include the archive. Use a number like `#57` to find an inventory ID in the selected group.

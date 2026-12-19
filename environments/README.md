@@ -1,4 +1,4 @@
-[MUDDLANDS](../README.md) / Packs
+[MUDDLANDS](../README.md) / [Visual gallery](../gallery/) / Packs
 
 # Server artwork
 

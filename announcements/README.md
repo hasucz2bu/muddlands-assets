@@ -1,15 +1,15 @@
-[MUDDLANDS](../README.md) / Announcements
+[MUDDLANDS](../README.md) / [Gallery](../gallery/) / Sources
 
 # Announcements artwork
 
-ID | Artwork | Pixels | Download
----:|---|---:|---
-27 | [Community event](../announcements/community-event.png) | 1200 × 675 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/announcements/community-event.png)
-28 | [Fresh wipe](../announcements/fresh-wipe.png) | 1200 × 675 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/announcements/fresh-wipe.png)
-29 | [Giveaway](../announcements/giveaway.png) | 1200 × 675 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/announcements/giveaway.png)
-30 | [Maintenance](../announcements/maintenance.png) | 1200 × 675 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/announcements/maintenance.png)
-31 | [Patch notes](../announcements/patch-notes.png) | 1200 × 675 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/announcements/patch-notes.png)
-32 | [Server offline](../announcements/server-offline.png) | 1200 × 675 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/announcements/server-offline.png)
-33 | [Server online](../announcements/server-online.png) | 1200 × 675 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/announcements/server-online.png)
-34 | [Server update](../announcements/server-update.png) | 1200 × 675 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/announcements/server-update.png)
-35 | [Wipe day](../announcements/wipe-day.png) | 1200 × 675 | [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/announcements/wipe-day.png)
+Community event | Fresh wipe | Giveaway
+:---: | :---: | :---:
+[![Community event](../gallery/thumbs/027.webp)](community-event.png)<br>№ 27 · 1200 × 675 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/announcements/community-event.png) | [![Fresh wipe](../gallery/thumbs/028.webp)](fresh-wipe.png)<br>№ 28 · 1200 × 675 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/announcements/fresh-wipe.png) | [![Giveaway](../gallery/thumbs/029.webp)](giveaway.png)<br>№ 29 · 1200 × 675 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/announcements/giveaway.png)
+
+Maintenance | Patch notes | Server offline
+:---: | :---: | :---:
+[![Maintenance](../gallery/thumbs/030.webp)](maintenance.png)<br>№ 30 · 1200 × 675 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/announcements/maintenance.png) | [![Patch notes](../gallery/thumbs/031.webp)](patch-notes.png)<br>№ 31 · 1200 × 675 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/announcements/patch-notes.png) | [![Server offline](../gallery/thumbs/032.webp)](server-offline.png)<br>№ 32 · 1200 × 675 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/announcements/server-offline.png)
+
+Server online | Server update | Wipe day
+:---: | :---: | :---:
+[![Server online](../gallery/thumbs/033.webp)](server-online.png)<br>№ 33 · 1200 × 675 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/announcements/server-online.png) | [![Server update](../gallery/thumbs/034.webp)](server-update.png)<br>№ 34 · 1200 × 675 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/announcements/server-update.png) | [![Wipe day](../gallery/thumbs/035.webp)](wipe-day.png)<br>№ 35 · 1200 × 675 · [Raw](https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/announcements/wipe-day.png)

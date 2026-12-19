@@ -4,6 +4,8 @@ import {createHash} from 'node:crypto';
 import {posix as path} from 'node:path';
 import assert from 'node:assert/strict';
 
+import {galleries} from './gallery.mjs';
+
 const base = 'https://raw.githubusercontent.com/hasucz2bu/muddlands-assets/main/';
 const packs = ['production', 'staging', 'ferrite', 'aux01', 'dev'];
 const names = ['Production', 'Staging', 'Ferrite', 'Aux', 'Dev'];
@@ -20,6 +22,7 @@ function walk(dir) {
         else files.add(child);
     }
 }
+
 walk('.');
 const sources = read('inventory.csv').trimEnd().split('\n').slice(1,62).map(line=>line.split(',').slice(0,8));
 const rows = [], hashes = new Map(), seen = new Set();
@@ -41,9 +44,9 @@ function add(fields,kind,sourceId) {
     return hash;
 }
 for (const row of sources) add(row,row[5]==='archive'?'archive':'source',row[0]);
-for (const [index,env] of packs.entries()) {
+for (const env of packs) {
     const dir = 'environments/'+env+'/';
-    const list = [];
+    let count = 0;
     for (const [id,src,w,h,,cat,scope,key] of sources) {
         if (cat==='archive' || (scope!=='shared' && scope!==env)) continue;
         assert(collections.includes(cat) && /^[a-z0-9]+(-[a-z0-9]+)*$/.test(key),key);
@@ -54,38 +57,31 @@ for (const [index,env] of packs.entries()) {
         assert.equal(hash===hashes.get(src),env==='production'||scope===env,file);
         assert(!variants.has(rel+':'+hash),'Repeated environment artwork: '+rel);
         variants.add(rel+':'+hash);
-        list.push({rel,cat,key,w,h,url});
+        count++;
     }
-    assert.equal(list.length,51,env);
-    const title = names[index];
-    const lines = ['[All packs](../README.md) / [Inventory](../../inventory.csv)','',
-        '# '+title+' Server','',
-        '[!['+title+' header](rust/header.png)]('+base+dir+'rust/header.png)','',
-        '51 PNGs. Use the **Raw** links when an application requires a direct image URL.','',
-        collections.map(cat=>'['+cat+']('+cat+'/)').join(' · '),''];
-    for (const cat of collections) {
-        lines.push('## '+cat[0].toUpperCase()+cat.slice(1),'','Artwork | Pixels | Download','---|---:|---');
-        for (const item of list.filter(x=>x.cat===cat)) {
-            lines.push('['+item.key.replaceAll('-',' ')+']('+item.rel+') | '+item.w+' × '+item.h+' | [Raw]('+item.url+')');
-        }
-        lines.push('');
-    }
-    outputs.set(dir+'README.md',lines.join('\n'));
+    assert.equal(count,51,env);
 }
 for (const file of files) {
     if (/\.(png|jpe?g)$/i.test(file) && !file.startsWith('tools/labels/')) assert(hashes.has(file),file);
 }
+galleries(rows,outputs,packs,names,collections,process.argv.includes('--write'));
 const header='number,path,width,height,raw_url,collection,environment,asset_key,kind,source_id,sha256';
 outputs.set('inventory.csv',[header,...rows.map(row=>row.join(','))].join('\n')+'\n');
 for (const [file,content] of outputs) {
-    if (process.argv.includes('--write')) writeFileSync(file,content);
+    if (process.argv.includes('--write')) {
+        if (!files.has(file) || read(file)!==content) writeFileSync(file,content);
+        files.add(file);
+    }
     else assert(read(file)===content,'Stale output: '+file);
 }
+if (process.argv.includes('--write')) walk('.');
 let links=0;
 for (const doc of files) {
     if (!doc.endsWith('.md')) continue;
     for (const [,link] of read(doc).matchAll(/\]\(([^)]+)\)/g)) {
-        if (link.startsWith(base)) assert(hashes.has(link.slice(base.length)),link);
+        if (link.startsWith('#')) {
+            assert(read(doc).toLowerCase().split('\n').includes('## '+link.slice(1).replaceAll('-',' ')),doc+' -> '+link);
+        } else if (link.startsWith(base)) assert(hashes.has(link.slice(base.length)),link);
         else if (!link.startsWith('https://')) {
             const target=path.join(path.dirname(doc),link);
             assert(link.endsWith('/') ? folders.has(target.slice(0,-1)) : files.has(target),doc+' -> '+target);

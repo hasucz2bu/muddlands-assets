@@ -4,3 +4,5 @@
 *.csv text eol=lf
 *.cs text eol=lf
 *.mjs text eol=lf
+*.webp binary
+*.html text eol=lf

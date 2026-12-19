@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<link rel="icon" href="data:,"><title>MUDDLANDS · Artwork library</title>
+<style>
+*{box-sizing:border-box} body{margin:0;background:#0a111b;color:#eff4fb;font:15px/1.5 "Segoe UI",sans-serif;color-scheme:dark}
+main{margin:auto;max-width:1460px;padding:28px clamp(16px,4vw,60px) 60px}
+header,.bar,footer,.meta,nav{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+header{gap:18px;margin-bottom:26px}header img{width:100px;height:100px;object-fit:cover;border-radius:50%}
+h1{margin:0;font-size:clamp(27px,4vw,44px);line-height:1.15;letter-spacing:-1px}
+strong{color:#ffca24;letter-spacing:3px;font-size:13px}p{margin:6px 0;color:#acc0d5}
+input,select,button,a{font:inherit;color:inherit}button,select,input{padding:10px 14px;border-radius:7px;border:1px solid #34485e;background:#132234;max-width:100%}
+button,a,select{cursor:pointer}button:hover,select:hover{background:#283d54}a{color:#ffd35c;text-underline-offset:4px}
+:focus-visible{outline:3px solid #ffd35c;outline-offset:3px}button[aria-pressed=true]{background:var(--accent);border-color:var(--accent);color:#070e17;font-weight:700}
+.bar{margin:18px 0 22px}input{flex:1 1 290px;min-width:0}nav{gap:7px}
+#results{display:grid;gap:20px;grid-template-columns:repeat(auto-fill,minmax(min(100%,305px),1fr))}
+article{border-radius:10px;overflow:hidden;background:#142235;border:1px solid #293b4f}
+article img{display:block;width:100%;height:auto;aspect-ratio:16/9}
+article a:hover img{filter:brightness(1.1)}section{padding:14px 16px 17px}
+.meta{font-size:12px;color:#a8bad3;gap:8px}.meta b{color:var(--accent);text-transform:uppercase;letter-spacing:1px}
+h2{font-size:19px;margin:3px 0 14px}footer{justify-content:space-between;gap:8px;font-size:14px}footer button{padding:5px 10px}
+#total{margin-left:auto;font-weight:600;color:#d2e0ef}#empty{margin:30px 0}#notice{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#fbc635;color:#0b1420;border-radius:5px;padding:10px 20px;font-weight:bold}#notice:empty{display:none}
+@media(max-width:560px){header img{display:none}nav button{font-size:14px;padding:8px 10px}.bar select{flex:auto}#total{margin-left:0}}
+</style>
+<main>
+<header><img id="mark" alt=""><div><strong>MUDDLANDS</strong><h1>Artwork library</h1>
+<p>Browse offline. Open an original on GitHub or copy its direct link.</p></div></header>
+<nav aria-label="Choose a pack"></nav>
+<div class="bar"><input type="search" aria-label="Search artwork" placeholder="Search by name, server, file or ID">
+<select aria-label="Collection"><option value="">All collections</option></select>
+<button id="reset">Reset</button><output id="total" aria-live="polite"></output></div>
+<div id="results"></div><p id="empty" hidden>No artwork matches these filters. Try a shorter search or reset.</p>
+<div id="notice" role="status"></div></main>
+<template><article><a target="_blank" rel="noopener"><img width="480" height="270" loading="lazy"></a>
+<section><div class="meta"><b></b><span></span></div><h2></h2><footer>
+<a target="_blank" rel="noopener">Open original ↗</a><button>Copy URL</button></footer></section></article></template>
+<script>
+const {records,images}=/*DATA*/;
+const $=s=>document.querySelector(s);
+const colors={production:'#ffcb27',staging:'#ff913d',ferrite:'#47ebef',aux01:'#d092ff',dev:'#56ec9a',shared:'#bfd0e7'};
+const cap=s=>s[0].toUpperCase()+s.slice(1).replaceAll('-',' ');
+const label=s=>({aux01:'Aux',all:'All packs',shared:'Sources',purge:'Purge Night'}[s]||cap(s));
+const names={1:'Alternate shield',3:'Wide banner',4:'Round ML icon',5:'Shield logo',8:'Legacy header',10:'HUD logo',46:'Original contact sheet',51:'Mudds Radio banner',52:'Purge header'};
+const name=r=>names[r.source]||cap(r.key);
+const search=$('input'),category=$('select'),grid=$('#results');
+$('#mark').src=images[records[3].hash];
+let selected='production',timer;
+const groups=['all','production','staging','ferrite','aux01','dev','shared'];
+for(const key of groups){
+    const b=document.createElement('button');
+    b.textContent=label(key);b.value=key;b.style.setProperty('--accent',colors[key]||'#fff');
+    b.onclick=()=>{selected=key;if(key!=='shared'&&category.value==='archive')category.value='';render()};
+    $('nav').append(b);
+}
+for(const c of [...new Set(records.map(r=>r.category))].sort())category.add(new Option(label(c),c));
+async function copy(url){
+    try{
+        await navigator.clipboard.writeText(url);
+        $('#notice').textContent='Direct URL copied';
+        clearTimeout(timer);timer=setTimeout(()=>$('#notice').textContent='',1800);
+    }catch{prompt('Copy the direct image URL',url)}
+}
+function render(){
+    for(const b of document.querySelectorAll('nav button'))b.setAttribute('aria-pressed',String(selected===b.value));
+    $('option[value=archive]').disabled=selected!=='shared';
+    const terms=search.value.trim().toLowerCase().split(/\s+/);
+    const list=records.filter(r=>{
+        if(selected==='shared'?r.kind==='pack':r.kind!=='pack'||(selected!=='all'&&r.env!==selected))return false;
+        if(category.value&&category.value!==r.category)return false;
+        const text=[r.file,name(r),r.env,r.key.replaceAll('-',' '),r.w+'x'+r.h].join(' ').toLowerCase();
+        return terms.every(t=>/^#\d+$/.test(t)||(terms.length===1 && /^\d+$/.test(t))?r.id===t.replace('#',''):text.includes(t));
+    });
+    if(selected==='all')list.sort((a,b)=>a.category.localeCompare(b.category)||a.key.localeCompare(b.key));
+    $('#total').textContent=list.length+' image'+(list.length===1?'':'s');
+    $('#empty').hidden=!!list.length;
+    grid.replaceChildren();
+    for(const r of list){
+        const el=$('template').content.firstElementChild.cloneNode(true);
+        el.style.setProperty('--accent',colors[r.env]);
+        const img=el.querySelector('img');
+        img.src=images[r.hash];img.alt=label(r.env)+' '+r.category+' '+name(r);
+        el.querySelector('b').textContent=label(r.env)+' / '+label(r.category);
+        el.querySelector('span').textContent='№ '+r.id+' · '+r.w+' × '+r.h;
+        el.querySelector('h2').textContent=name(r);
+        for(const a of el.querySelectorAll('a'))a.href=r.url;
+        el.querySelector('button').onclick=()=>copy(r.url);
+        grid.append(el);
+    }
+}
+search.oninput=category.onchange=render;
+$('#reset').onclick=()=>{selected='production';search.value=category.value='';render()};
+render();
+</script></html>

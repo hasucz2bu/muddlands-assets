@@ -2,11 +2,11 @@
 
 ![MUDDLANDS - Survive Together. Build Your Legacy.](branding/muddlands-banner.png)
 
-[Browse all packs](environments/) · [Inventory](inventory.csv) · [Build and naming guide](CONTRIBUTING.md)
+**[Open the visual gallery](gallery/)** · [Browse all packs](environments/) · [Inventory](inventory.csv) · [Build and naming guide](CONTRIBUTING.md)
 
 ## Rust
 
-Each pack contains **51 PNGs** in eight folders. Open a pack for all direct URLs, or use the quick links below.
+Each pack contains **51 PNGs** in eight folders. Open a pack for clickable previews and direct URLs, or use the quick links below.
 
 Pack | Identifier | Browser header | Logo | Loading screen
 ---|---|---|---|---
